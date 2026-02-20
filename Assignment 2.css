@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 1. Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: #0e0063;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* 2. Hero Section with Background */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                linear-gradient(135deg, #0e0063, #0158fa); /* Requirement: Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-btn {
+    padding: 10px 25px;
+    background: #ffdb58;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* 3. Cards Styling (Borders & Shadows) */
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Requirement: Responsive */
+    justify-content: center;
+    gap: 20px;
+    padding: 50px 5%;
+}
+
+.card {
+    width: 250px;
+    padding: 20px;
+    border: 2px solid #0158fa; /* Requirement: Border */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Requirement: Shadow */
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s ease; /* For smooth Hover */
+}
+
+/* Requirement: Hover Effects */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border-color: #ffdb58;
+}
+
+/* 4. Responsive Design (Media Query) */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Mobile par links hide kar den */
+    .hero h1 { font-size: 1.5rem; }
+    .card { width: 100%; } /* Mobile par card full width ho jaye */
+}
